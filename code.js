@@ -6,3 +6,4 @@ function plus(a=2,b=3){
 function mines(a=3,b=2){
     return b
 }
+let w = 8
